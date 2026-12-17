@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store

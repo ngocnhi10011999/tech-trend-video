@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(trend-video)",
+      "Bash(python3 tools/trend_state.py:*)",
+      "Bash(python3 tools/github_trending.py:*)",
+      "Bash(python3 tools/verify_script.py:*)",
+      "Bash(python3 tools/posting_guard.py:*)",
+      "Bash(python3 tools/fetch_page.py:*)",
+      "Bash(python3 tools/robots_check.py:*)",
+      "WebSearch"
+    ],
+    "ask": [
+      "Edit(.claude/settings.json)",
+      "Edit(.claude/settings.local.json)",
+      "Edit(.claude/skills/*/SKILL.md)",
+      "Edit(.claude/commands/**)",
+      "Edit(.claude/agents/**)",
+      "Edit(.github/**)",
+      "Edit(tools/**)",
+      "Edit(.agents/**)",
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "WebFetch(domain:linkedin.com)",
+      "WebFetch(domain:www.linkedin.com)",
+      "Bash(curl -d:*)",
+      "Bash(curl --data:*)",
+      "Bash(curl -F:*)",
+      "Bash(curl --form:*)",
+      "Bash(curl -T:*)",
+      "Bash(curl --upload-file:*)",
+      "Bash(curl -X POST:*)",
+      "Bash(curl -X PUT:*)",
+      "Bash(curl --request POST:*)",
+      "Bash(wget --post-data:*)",
+      "Bash(wget --post-file:*)",
+      "Bash(scp:*)",
+      "Bash(sftp:*)",
+      "Bash(ssh:*)",
+      "Bash(nc:*)"
+    ]
+  }
+}
