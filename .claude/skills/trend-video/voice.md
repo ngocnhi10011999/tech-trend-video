@@ -1,17 +1,18 @@
 # Narration voice
 
-Filled by `/setup`; the defaults below apply until then.
+Filled by `/setup` on 2026-12-17.
 
 ## Register
-- **Pronouns:** [PRONOUNS] (mình – bạn)
-- **Tone:** [TONE] (friendly, fast, a little playful; an engineer telling a friend about something cool)
-- **Regional style:** [REGION] (neutral, readable by both North and South audiences)
+- **Pronouns:** mình – bạn
+- **Tone:** friendly, fast, a little playful; like telling a friend about something cool you found
+- **Regional style:** Southern: natural Southern wording and particles (nè, nha, xài, hông), kept light so any viewer understands
 
 ## Technical terms
-- Keep established English terms as they are: repo, star, framework, deploy, prompt, agent, open source, benchmark.
-- Explain a term the first time only if the audience profile is junior: one short clause, never a lecture.
+- The audience is mostly non-developers: explain every technical term the first time in one short plain clause ("open source, tức là mã nguồn mở, ai cũng xem và xài miễn phí được"), never a lecture.
+- Prefer everyday words over jargon: say what the tool does for the viewer, not how it is built.
+- Keep established English words people already hear on TikTok (app, AI, open source, free) as they are.
 - Say product and repo names exactly as written; never translate them.
-- Numbers: Vietnamese notation in narration ("1.850 sao", "12 nghìn sao"); rounding is fine as long as it stays within 5% of the summary figure.
+- Numbers: Vietnamese notation in narration ("1.850 sao", "12 nghìn sao"); rounding is fine as long as it stays within 5% of the summary figure. Explain what a GitHub star means the first time it comes up.
 
 ## Sentence rules
 - One idea per sentence. Sentences of 8–20 syllables read best aloud.
@@ -20,7 +21,7 @@ Filled by `/setup`; the defaults below apply until then.
 - Hype words (đỉnh, khủng, siêu phẩm) at most once per video.
 - End with the standard CTA from `channel-profile.md`.
 
-## Example lines (replace with your own during /setup)
+## Example lines
 - Hook: "Đọc file CSV nhanh gấp 8 lần pandas, có thật không?"
 - Transition: "Điều hay nhất là…"
-- CTA: "Follow kênh để xem một repo hot mỗi ngày nhé."
+- CTA: "Follow kênh để xem mỗi ngày một công cụ miễn phí hay ho nhé."
